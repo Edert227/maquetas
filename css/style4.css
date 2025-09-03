@@ -1,0 +1,83 @@
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 15px;
+            background-color: #f5f5dc;
+            display: grid;
+            grid-template-columns: 1fr 2fr 1fr; 
+            grid-template-rows: auto auto 1fr auto;
+            gap: 15px;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: #c9a59b;
+            padding: 20px;
+            border-radius: 8px;
+            grid-column: 1 / 4; 
+        }
+
+        nav {
+            background-color: #e7a59b;
+            padding: 15px;
+            border-radius: 8px;
+            grid-column: 1 / 4; 
+        }
+        
+        main {
+            background-color: #e8d0a9;
+            padding: 15px;
+            border-radius: 8px;
+            grid-column: 2 / 3; 
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        article {
+            background-color: #f7e2c9;
+            padding: 15px;
+            border-radius: 8px;
+            flex-grow: 1;
+            margin-bottom: 15px;
+        }
+
+        section {
+            background-color: #ffffff;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        
+        aside {
+            background-color: #b79492;
+            padding: 15px;
+            border-radius: 8px;
+            grid-column: 1 / 2; 
+            grid-row: 3 / 4; 
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        aside:nth-of-type(2) {
+            background-color: #795d5b;
+            padding: 15px;
+            border-radius: 8px;
+            grid-column: 3 / 4; 
+            grid-row: 3 / 4; 
+        }
+        
+        aside section {
+            background-color: #e1d1c3;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #5d4037;
+            padding: 20px;
+            border-radius: 8px;
+            grid-column: 1 / 4; 
+            text-align: center;
+        }

@@ -1,0 +1,62 @@
+ body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f2e9d0; 
+            display: grid;
+            gap: 20px;
+            grid-template-columns: 200px 1fr 200px;
+            grid-template-rows: auto 1fr auto; 
+            grid-template-areas:
+                "header header header"
+                "nav main aside"
+                "footer footer footer";
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: #8c2f39; 
+            padding: 20px;
+            border-radius: 10px;
+            grid-area: header;
+        }
+
+        nav {
+            background-color: #8c2f39;
+            padding: 20px;
+            border-radius: 10px;
+            grid-area: nav;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            grid-area: main;
+        }
+        
+        article {
+            background-color: #8c2f39;
+            padding: 20px;
+            border-radius: 10px;
+            min-height: 150px;
+        }
+
+        aside {
+            background-color: #8c2f39;
+            padding: 20px;
+            border-radius: 10px;
+            grid-area: aside;
+        }
+        
+        footer {
+            background-color: #8c2f39;
+            padding: 20px;
+            border-radius: 10px;
+            grid-area: footer;
+        }
+        header, nav, article, aside, footer {
+            color: white;
+            text-align: center;
+            font-size: 1.2em;
+        }
